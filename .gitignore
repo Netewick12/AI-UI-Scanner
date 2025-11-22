@@ -1,0 +1,14 @@
+# Archivos de Node
+/node_modules
+/dist
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de Sistema Operativo
+.DS_Store
+Thumbs.db
+
+# Logs y Cache de la IA (Ollama)
+/ollama_logs
+/ollama_cache
